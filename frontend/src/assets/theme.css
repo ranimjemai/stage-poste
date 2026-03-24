@@ -1,0 +1,17 @@
+:root {
+  --primary: #4f46e5;
+  --secondary: #6366f1;
+  --bg: linear-gradient(135deg, #eef2ff, #f8fafc);
+  --card-bg: #ffffff;
+  --text-dark: #1e293b;
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--text-dark);
+}

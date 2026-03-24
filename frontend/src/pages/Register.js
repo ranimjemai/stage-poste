@@ -33,7 +33,7 @@ const Register = () => {
       <form onSubmit={handleRegister} className="auth-form">
         <h2>Créer un compte</h2>
         {error && <p className="error">{error}</p>}
-        <input type="text" name="nom" placeholder="Nom" value={formData.nom} onChange={handleChange} required />
+        <input type="text" name="nom" placeholder="Nom et prénom" value={formData.nom} onChange={handleChange} required />
         <input type="email" name="email" placeholder="Email" value={formData.email} onChange={handleChange} required />
         <input type="password" name="password" placeholder="Mot de passe" value={formData.password} onChange={handleChange} required />
         <input type="text" name="cin" placeholder="CIN" value={formData.cin} onChange={handleChange} required />
